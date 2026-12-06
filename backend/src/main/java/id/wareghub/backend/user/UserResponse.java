@@ -1,0 +1,3 @@
+package id.wareghub.backend.user;
+
+public record UserResponse(Long id, String fullName, String username, String email) {}

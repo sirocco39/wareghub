@@ -7,3 +7,7 @@ spring:
     hibernate:
       ddl-auto: validate
     open-in-view: false
+
+wareghub:
+  jwt:
+    secret: "${JWT_SECRET:dev-only-secret-ganti-di-production-minimal-32-karakter}"

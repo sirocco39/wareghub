@@ -40,4 +40,10 @@ public class GlobalExceptionHandler {
     public ErrorResponse handleInvalidCredentials(InvalidCredentialsException exception) {
         return new ErrorResponse(Map.of("credentials", List.of(exception.getMessage())));
     }
+
+    @ExceptionHandler(NotFoundException.class)
+    @ResponseStatus(HttpStatus.NOT_FOUND)
+    public ErrorResponse handleNotFound(NotFoundException exception) {
+        return new ErrorResponse(Map.of("resource", List.of(exception.getMessage())));
+    }
 }

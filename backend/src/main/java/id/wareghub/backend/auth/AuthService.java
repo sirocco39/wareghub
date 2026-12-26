@@ -29,7 +29,7 @@ public class AuthService {
         }
 
         String email = request.email().strip().toLowerCase(Locale.ROOT);
-        if (userRepository.existsByEmail(request.email())) {
+        if (userRepository.existsByEmail(email)) {
             throw new FieldValidationException("email", "Email sudah terdaftar");
         }
 

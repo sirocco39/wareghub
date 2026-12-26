@@ -11,3 +11,4 @@ spring:
 wareghub:
   jwt:
     secret: "${JWT_SECRET:dev-only-secret-ganti-di-production-minimal-32-karakter}"
+    access-token-ttl-seconds: 86400
